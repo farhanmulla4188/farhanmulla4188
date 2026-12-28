@@ -1,16 +1,22 @@
-## Hi there 👋
+# Farhan Mulla
 
-<!--
-**farhanmulla4188/farhanmulla4188** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python Full Stack Developer
 
-Here are some ideas to get you started:
+I am passionate about developing web applications and improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Technical Skills**
+- Python
+- FastAPI
+- PostgreSQL
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- React
+- Git and GitHub
+
+**Projects**
+- Bank of Python Portal
+- Loan Management System
+- School Bus Management System
+
